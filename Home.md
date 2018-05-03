@@ -1,6 +1,5 @@
 # Introduction
-* [Git Setup](git-setup.wiki)
-* [Suggested Approach](suggested-approach.md)
+* [Suggested Approach](suggested-approach)
 
 # Minimal Features (**more or less final, there will be no big additional requirements **)
 * World view
