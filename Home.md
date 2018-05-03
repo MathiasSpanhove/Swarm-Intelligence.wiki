@@ -5,7 +5,7 @@
 * World view
     * Each species should be distinguishable is some way. The most straightforward approach is to use separate colors.
     * Responsiveness: use ViewBoxes and/or ScrollViewers
-* [Parameter View](parameter-view.md): the boid's behavior must be modifiable. You must deal with at least all the RangedDoubleParameters. There are also string parameters, but you are allowed to filter them out if you want.
+* [Parameter View](parameter-view): the boid's behavior must be modifiable. You must deal with at least all the RangedDoubleParameters. There are also string parameters, but you are allowed to filter them out if you want.
     * Do not hardcode parameters. The Bindings class gives you a list of all parameters, so write code that relies on this list to build the view. An ItemsControl can help.
 * It should be possible to add boids in some ways.
     * The position of the new boid can be handled in multiple ways. Implementing one way suffices. For example,
@@ -25,8 +25,8 @@
 
 # Feature Suggestions
 * Modifiable world size
-* [Skinning](skinning.md)
-* [Zoomable world view](zoomable-world-view.md)
+* [Skinning](skinning)
+* [Zoomable world view](zoomable-world-view)
 * Arbitrary simulation speed
 * Full screen mode
 * User-customizable species colors
